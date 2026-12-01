@@ -51,10 +51,10 @@
     "September"
   ],
   "image": null,
-  "sourceUrl": "https://www.blccampus.edu.lk/index.php/Pages/Course/14",
   "retrieved": "2026-11-28",
   "verificationStatus": "needs-confirmation",
   "reviewNotes": [
     "Subject table is empty and no awarding body is shown on the source page."
-  ]
+  ],
+  "sourceUrl": "#"
 }

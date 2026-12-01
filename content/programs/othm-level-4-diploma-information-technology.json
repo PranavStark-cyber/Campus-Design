@@ -83,11 +83,11 @@
     "September"
   ],
   "image": null,
-  "sourceUrl": "https://www.blccampus.edu.lk/index.php/Pages/Course/15",
   "retrieved": "2026-11-28",
   "verificationStatus": "needs-confirmation",
   "reviewNotes": [
     "Confirm awarding arrangement and centre approval with OTHM.",
     "Awarding organisation is taken from the course title; the page may not name it separately."
-  ]
+  ],
+  "sourceUrl": "#"
 }

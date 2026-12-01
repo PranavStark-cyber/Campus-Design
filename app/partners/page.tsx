@@ -6,7 +6,7 @@ import { partners } from "@/lib/content";
 import { pageMeta } from "@/lib/seo";
 import { canShow } from "@/lib/site";
 
-export const metadata = pageMeta("Academic partners and qualifications", "Universities and awarding organisations connected with BLC Campus courses in Jaffna, and what to check before you enrol.", "/partners");
+export const metadata = pageMeta("Academic partners and qualifications", "Universities and awarding organisations connected with Nova 782 Campus courses in Meridian City, and what to check before you enrol.", "/partners");
 
 export default function Partners() {
   return (
@@ -30,8 +30,8 @@ export default function Partners() {
           <h2 id="check" className="!text-3xl">Before you enrol, ask</h2>
           <ul className="prose-list mt-4">
             <li>Which organisation awards this qualification?</li>
-            <li>Is the agreement between that organisation and BLC Campus current for my intake?</li>
-            <li>What approval or recognition applies in Sri Lanka and wherever I plan to work or study next?</li>
+            <li>Is the agreement between that organisation and Nova 782 Campus current for my intake?</li>
+            <li>What approval or recognition applies in Exampleland and wherever I plan to work or study next?</li>
             <li>Are there award, registration or examination fees in addition to tuition?</li>
           </ul>
         </section>

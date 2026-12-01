@@ -22,7 +22,7 @@ export default async function Article({ params }: { params: Promise<{ slug: stri
   const others = news.filter((o) => o.id !== n.id).slice(0, 3);
   return (
     <>
-      <JsonLd data={{ "@context": "https://schema.org", "@type": "NewsArticle", headline: n.title, datePublished: n.date, mainEntityOfPage: `${siteUrl}/news/${n.slug}`, publisher: { "@type": "EducationalOrganization", name: "BLC Campus" } }} />
+      <JsonLd data={{ "@context": "https://schema.org", "@type": "NewsArticle", headline: n.title, datePublished: n.date, mainEntityOfPage: `${siteUrl}/news/${n.slug}`, publisher: { "@type": "EducationalOrganization", name: "Nova 782 Campus" } }} />
       <PageHeader title={n.title} crumbs={[["News and events", "/news"], [n.title, `/news/${n.slug}`]]}>
         <p className="mt-5"><time dateTime={n.date}>{formatDate(n.date)}</time>. {n.category}</p>
       </PageHeader>

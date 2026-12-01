@@ -7,7 +7,7 @@ import { programListings } from "@/lib/content";
 import { withImages } from "@/lib/media";
 import { pageMeta } from "@/lib/seo";
 
-export const metadata = pageMeta("Courses in Jaffna: diploma and degree programs", "Search BLC Campus business management, IT and English teaching (TESL) courses in Jaffna by subject, qualification and entry requirement.", "/programs");
+export const metadata = pageMeta("Courses in Meridian City: diploma and degree programs", "Search Nova 782 Campus business management, IT and English teaching (TESL) courses in Meridian City by subject, qualification and entry requirement.", "/programs");
 
 export default function Programs() {
   const list = withImages(programListings());

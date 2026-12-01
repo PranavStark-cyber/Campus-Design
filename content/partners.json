@@ -5,7 +5,7 @@
     "country": "Malaysia",
     "type": "University",
     "url": "https://www.lincoln.edu.my/",
-    "note": "Logo shown under “University Partners” on the BLC homepage. Two business course pages describe their programs as Lincoln University College programs."
+    "note": "Logo shown under “University Partners” on the Nova 782 homepage. Two business course pages describe their programs as Lincoln University College programs."
   },
   {
     "id": "qiup",
@@ -13,7 +13,7 @@
     "country": "Malaysia",
     "type": "University",
     "url": "https://www.qiup.edu.my/",
-    "note": "Logo shown under “University Partners” on the BLC homepage."
+    "note": "Logo shown under “University Partners” on the Nova 782 homepage."
   },
   {
     "id": "othm",
@@ -21,7 +21,7 @@
     "country": "United Kingdom",
     "type": "Awarding organisation",
     "url": "https://www.othm.org.uk/",
-    "note": "Logo shown under “University Partners” on the BLC homepage. Four listed courses are OTHM qualifications."
+    "note": "Logo shown under “University Partners” on the Nova 782 homepage. Four listed courses are OTHM qualifications."
   },
   {
     "id": "ibas",
@@ -29,7 +29,7 @@
     "country": null,
     "type": "Education organisation",
     "url": null,
-    "note": "Logo shown under “University Partners” on the BLC homepage."
+    "note": "Logo shown under “University Partners” on the Nova 782 homepage."
   },
   {
     "id": "onsky",
@@ -37,14 +37,14 @@
     "country": null,
     "type": "Education organisation",
     "url": null,
-    "note": "Logo shown under “University Partners” on the BLC homepage."
+    "note": "Logo shown under “University Partners” on the Nova 782 homepage."
   },
   {
     "id": "slfi",
-    "name": "Sri Lanka Foundation Institute",
-    "country": "Sri Lanka",
+    "name": "Exampleland Foundation Institute",
+    "country": "Exampleland",
     "type": "Learning centre agreement",
     "url": null,
-    "note": "BLC announced an agreement, signed on 23 March 2021, to act as a learning centre in Jaffna District."
+    "note": "Nova 782 announced an agreement, signed on 23 March 2021, to act as a learning centre in Meridian City District."
   }
 ]

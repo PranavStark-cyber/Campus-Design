@@ -5,7 +5,7 @@ import { news } from "@/lib/content";
 import { eventEntries, newsEntries } from "@/lib/entries";
 import { pageMeta } from "@/lib/seo";
 
-export const metadata = pageMeta("News and events", "Announcements, academic activities and events from BLC Campus in Jaffna.", "/news");
+export const metadata = pageMeta("News and events", "Announcements, academic activities and events from Nova 782 Campus in Meridian City.", "/news");
 
 export default function News() {
   const entries: Entry[] = [...newsEntries(), ...eventEntries()].sort((x, y) => y.date.localeCompare(x.date));

@@ -1,4 +1,4 @@
-/** The application steps shown on the home and Admissions pages. A proposal until BLC Campus confirms it. */
+/** The application steps shown on the home and Admissions pages. A proposal until Nova 782 Campus confirms it. */
 export const admissionSteps: { title: string; text: string; link?: [string, string] }[] = [
   { title: "Explore programs", text: "Choose a subject and level. You can filter by what you have already completed.", link: ["Browse programs", "/programs"] },
   { title: "Check the requirements", text: "Read the entry requirements on the course page, including any foundation course or age condition.", link: ["Compare requirements", "/admissions#requirements"] },

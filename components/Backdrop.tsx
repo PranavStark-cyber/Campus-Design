@@ -22,7 +22,7 @@ export function Backdrop({ slot, art, shade, artClass, frame = "inset-0", focus 
   return (
     <>
       {m.videoSrc ? (
-        <BackdropVideo src={m.videoSrc} poster={m.exists ? m.src : undefined} shade={shade} frame={frame} focus={focus} buttonClass={`${cornerClass} ${m.blcPhoto ? "" : "!mb-9"}`} />
+        <BackdropVideo src={m.videoSrc} poster={m.exists ? m.src : undefined} shade={shade} frame={frame} focus={focus} buttonClass={`${cornerClass} ${m.nova782Photo ? "" : "!mb-9"}`} />
       ) : (
         <div className="absolute inset-0 -z-10">
           {m.exists ? (
@@ -36,7 +36,7 @@ export function Backdrop({ slot, art, shade, artClass, frame = "inset-0", focus 
         </div>
       )}
       {filled && opening && <TileOpening kind={opening} frame={frame} />}
-      {filled && !m.blcPhoto && <IllustrativeTag className={cornerClass} />}
+      {filled && !m.nova782Photo && <IllustrativeTag className={cornerClass} />}
       {!filled && reviewMode && <PhotoNeeded compact brief={m.brief} file={m.file} className="hidden xl:block" />}
     </>
   );

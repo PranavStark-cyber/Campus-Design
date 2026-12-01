@@ -9,7 +9,7 @@ import { getGallery } from "@/lib/media";
 import { pageMeta } from "@/lib/seo";
 import { canShow, reviewMode } from "@/lib/site";
 
-export const metadata = pageMeta("Campus life", "Events, celebrations and facilities at BLC Campus in Jaffna, including orientation, convocation, Thai Pongal and Vaani Vizha.", "/campus-life");
+export const metadata = pageMeta("Campus life", "Events, celebrations and facilities at Nova 782 Campus in Meridian City, including orientation, convocation, Thai Pongal and Vaani Vizha.", "/campus-life");
 
 export default function CampusLife() {
   const albums = Object.fromEntries(events.map((e) => [e.gallery, e.title]));

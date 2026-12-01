@@ -1,6 +1,6 @@
 import { reviewMode } from "@/lib/site";
 
-/** Internal note for BLC reviewers. Never rendered in public mode. Amber keeps it distinct from the brand colours. */
+/** Internal note for Nova 782 reviewers. Never rendered in public mode. Amber keeps it distinct from the brand colours. */
 export function ReviewNote({ children, className = "" }: { children: React.ReactNode; className?: string }) {
   if (!reviewMode) return null;
   return (

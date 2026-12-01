@@ -256,11 +256,11 @@
     "September"
   ],
   "image": null,
-  "sourceUrl": "https://www.blccampus.edu.lk/index.php/Pages/Course/11",
   "retrieved": "2026-11-28",
   "verificationStatus": "needs-confirmation",
   "reviewNotes": [
     "The course page describes this as a program of Lincoln University College but does not name an awarding body. Confirm both, and that the agreement is current.",
     "Source table repeats codes BBA 2553 and BBA 3813 and lacks codes for Finance and Public Relations."
-  ]
+  ],
+  "sourceUrl": "#"
 }

@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Draws the original "students standing" illustrations in public/art/.
 
-These are drawings of no one in particular, used as backgrounds until approved BLC photographs are added.
+These are drawings of no one in particular, used as backgrounds until approved Nova 782 photographs are added.
 Run from Source-Code/:  python scripts/make-student-art.py
 """
 from pathlib import Path

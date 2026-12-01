@@ -41,7 +41,7 @@ const config: NextConfig = {
       "17": "othm-level-3-foundation-diploma-information-technology", "18": "othm-level-3-diploma-business-management",
     };
     const pages: [string, string][] = [
-      ["Home", "/"], ["AboutBLC", "/about"], ["Governors", "/about#leadership"], ["Messages", "/about#leadership"],
+      ["Home", "/"], ["AboutNova782", "/about"], ["Governors", "/about#leadership"], ["Messages", "/about#leadership"],
       ["News", "/news"], ["ContactUs", "/contact"], ["Gallery", "/campus-life"], ["Video_Gallery", "/campus-life"],
     ];
     return [

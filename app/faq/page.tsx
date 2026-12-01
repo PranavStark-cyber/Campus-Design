@@ -4,7 +4,7 @@ import { PageHeader } from "@/components/PageHeader";
 import { faqs } from "@/lib/content";
 import { pageMeta } from "@/lib/seo";
 
-export const metadata = pageMeta("Questions and answers", "Answers about BLC Campus courses, entry requirements, intakes, duration, fees, qualifications and contact details.", "/faq");
+export const metadata = pageMeta("Questions and answers", "Answers about Nova 782 Campus courses, entry requirements, intakes, duration, fees, qualifications and contact details.", "/faq");
 
 export default function FaqPage() {
   const categories = [...new Set(faqs.map((f) => f.category))];

@@ -1,13 +1,13 @@
 {
-  "name": "BLC Campus",
-  "shortDescription": "A private higher education institution in Jaffna, in Sri Lanka's Northern Province.",
-  "founder": "Dr. V. Amalraj",
+  "name": "Nova 782 Campus",
+  "shortDescription": "A private higher education institution in Meridian City.",
+  "founder": "Dr. Rowan Vale",
   "established": null,
-  "vision": "To make our institute the leader in Tertiary Education in Sri Lanka in line with International standards",
+  "vision": "To make our institute the leader in Tertiary Education in Exampleland in line with International standards",
   "mission": "To inspire and motivate young minds to take the global platform in their chosen career pathways",
   "history": [
-    "BLC Campus began as a small educational institution established by its founder, Dr. V. Amalraj.",
-    "It has since grown into a tertiary education centre in Jaffna, responding to a need for access to higher study in a region affected by conflict."
+    "Nova 782 Campus began as a small educational institution established by its founder, Dr. Rowan Vale.",
+    "It has since grown into a tertiary education centre in Meridian City."
   ],
   "commitments": [
     {
@@ -37,46 +37,35 @@
     "Weekend courses"
   ],
   "address": {
-    "street": "55 Kachcheri Nallur Road",
-    "city": "Jaffna",
-    "country": "Sri Lanka",
-    "countryCode": "LK"
+    "street": "782 Meridian Avenue",
+    "city": "Meridian City",
+    "country": "Exampleland",
+    "countryCode": "XX"
   },
   "phones": [
     {
-      "display": "021 222 3355",
-      "tel": "+94212223355"
+      "display": "(555) 782-0101",
+      "tel": "+15557820101"
     },
     {
-      "display": "021 437 4443",
-      "tel": "+94214374443"
+      "display": "(555) 782-0102",
+      "tel": "+15557820102"
     },
     {
-      "display": "+94 77 707 4460",
-      "tel": "+94777074460"
+      "display": "(555) 782-0103",
+      "tel": "+15557820103"
     }
   ],
-  "email": "info@blccampus.com",
+  "email": "info@nova782.example",
   "map": {
-    "embed": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3933.0771892228922!2d80.01377211473957!3d9.67444599307486!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3afe55cb68afec93%3A0xebcc28b766b5b014!2sBLC%20Campus!5e0!3m2!1sen!2slk!4v1603434383128!5m2!1sen!2slk",
-    "link": "https://www.google.com/maps/search/?api=1&query=BLC+Campus+55+Kachcheri+Nallur+Road+Jaffna"
+    "embed": "",
+    "link": "#"
   },
   "social": [
     {
-      "name": "Facebook",
-      "url": "https://www.facebook.com/BLCCampus/"
-    },
-    {
-      "name": "Instagram",
-      "url": "https://www.instagram.com/blc_campus/"
-    },
-    {
-      "name": "LinkedIn",
-      "url": "https://lk.linkedin.com/company/blc-campus"
+      "name": "Website",
+      "url": "#"
     }
   ],
-  "sources": {
-    "about": "https://www.blccampus.edu.lk/index.php/AboutBLC",
-    "contact": "https://www.blccampus.edu.lk/index.php/ContactUs"
-  }
+  "sources": {}
 }

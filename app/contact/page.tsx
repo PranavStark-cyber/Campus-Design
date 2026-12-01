@@ -5,7 +5,7 @@ import { ReviewNote } from "@/components/ReviewNote";
 import { institution, programs } from "@/lib/content";
 import { pageMeta } from "@/lib/seo";
 
-export const metadata = pageMeta("Contact admissions", "Contact BLC Campus, 55 Kachcheri Nallur Road, Jaffna. Telephone 021 222 3355 or send a course enquiry.", "/contact");
+export const metadata = pageMeta("Contact admissions", "Contact Nova 782 Campus, 55 Meridian Avenue, Meridian City. Telephone (555) 782-0101 or send a course enquiry.", "/contact");
 
 export default async function Contact({ searchParams }: { searchParams: Promise<{ type?: string; program?: string }> }) {
   const query = await searchParams;
@@ -13,7 +13,7 @@ export default async function Contact({ searchParams }: { searchParams: Promise<
   const options = programs.map((p) => ({ slug: p.slug, title: p.title }));
   return (
     <>
-      <PageHeader title="Contact BLC Campus" intro="Ask about courses, entry requirements, fees and intakes." crumbs={[["Contact", "/contact"]]} />
+      <PageHeader title="Contact Nova 782 Campus" intro="Ask about courses, entry requirements, fees and intakes." crumbs={[["Contact", "/contact"]]} />
       <div className="wrap section grid gap-12 lg:grid-cols-[1fr_20rem] lg:gap-16">
         <div>
           <ReviewNote className="mb-6">The form delivers only after an email server or webhook is configured. Until then it tells visitors their message was not sent. See the deployment guide.</ReviewNote>

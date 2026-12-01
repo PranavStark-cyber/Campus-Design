@@ -1,5 +1,5 @@
 [
-  { "id": "amalraj", "name": "Dr. V. Amalraj", "position": "Founder and Chairman", "biography": null, "image": null, "status": "needs-confirmation" },
+  { "id": "vale", "name": "Dr. Rowan Vale", "position": "Founder and Chair", "biography": null, "image": null, "status": "needs-confirmation" },
   { "id": "rajapaksha", "name": "Prof. Rohan Rajapaksha", "position": "Board of Governors", "biography": "Emeritus Professor and former member of the University Grants Commission.", "image": null, "status": "needs-confirmation" },
   { "id": "hirimburegama", "name": "Dr. Kumara Hirimburegama", "position": "Board of Governors", "biography": "Former Vice Chancellor of a state university.", "image": null, "status": "needs-confirmation" }
 ]

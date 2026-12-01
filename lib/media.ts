@@ -10,11 +10,11 @@ const pub = path.join(process.cwd(), "public");
 
 /** Returns the slot only when an approved file has actually been added. */
 export function getMedia(slot: Slot) {
-  const entry: { file: string; alt: string; brief: string; video?: string; blcPhoto?: boolean; illustrationAlt?: string; focus?: string } = media[slot];
+  const entry: { file: string; alt: string; brief: string; video?: string; nova782Photo?: boolean; illustrationAlt?: string; focus?: string } = media[slot];
   return {
     ...entry, src: `/${entry.file}`, exists: fs.existsSync(path.join(pub, entry.file)),
     videoSrc: entry.video && fs.existsSync(path.join(pub, entry.video)) ? `/${entry.video}` : null,
-    blcPhoto: entry.blcPhoto === true,
+    nova782Photo: entry.nova782Photo === true,
   };
 }
 
@@ -26,7 +26,7 @@ export function withImages(items: ProgramListing[]): ProgramListing[] {
     const own = `media/programs/${p.slug}.webp`;
     const subject = getMedia(`school-${p.school}`);
     if (exists(own)) return { ...p, image: `/${own}` };
-    return { ...p, image: subject.exists ? subject.src : null, imageFocus: subject.focus, illustrative: subject.exists && !subject.blcPhoto };
+    return { ...p, image: subject.exists ? subject.src : null, imageFocus: subject.focus, illustrative: subject.exists && !subject.nova782Photo };
   });
 }
 

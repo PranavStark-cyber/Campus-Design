@@ -12,8 +12,8 @@ import { reviewMode, siteUrl } from "@/lib/site";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
-  title: { default: "BLC Campus | Higher education in Jaffna", template: "%s | BLC Campus" },
-  description: "Business, IT and English teaching courses in Jaffna, Sri Lanka: OTHM diplomas, Higher Diplomas and degrees at BLC Campus.",
+  title: { default: "Nova 782 Campus | Higher education in Meridian City", template: "%s | Nova 782 Campus" },
+  description: "Business, IT and English teaching courses in Meridian City, Exampleland: OTHM diplomas, Higher Diplomas and degrees at Nova 782 Campus.",
   robots: reviewMode ? { index: false, follow: false } : { index: true, follow: true },
   formatDetection: { telephone: false },
 };
@@ -27,7 +27,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <a href="#main" className="sr-only z-50 bg-accent px-4 py-3 font-semibold text-white focus:not-sr-only focus:fixed focus:left-3 focus:top-3">Skip to content</a>
         {reviewMode && (
           <div role="region" aria-label="Review draft notice" className="bg-[#7c3a04] py-1.5 text-center text-[0.95rem] text-white">
-            <p className="wrap">Review draft for BLC Campus. Items marked “To confirm” need approval before launch.</p>
+            <p className="wrap">Review draft for Nova 782 Campus. Items marked “To confirm” need approval before launch.</p>
           </div>
         )}
         <Header logo={<Logo priority />} />

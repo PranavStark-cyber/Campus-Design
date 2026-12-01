@@ -67,7 +67,7 @@ export function InquiryForm({ programs, email, application, wanted }: {
         <div className="hidden" aria-hidden><label>Leave this empty<input name="website" tabIndex={-1} autoComplete="off" /></label></div>
         <div className="sm:col-span-2">
           <label className="flex gap-3"><input {...field("consent")} type="checkbox" value="yes" className="mt-1.5 h-5 w-5 shrink-0 accent-brand" />
-            <span>BLC Campus may use these details to reply to my enquiry. <a href="/privacy" className="link">Privacy information</a></span></label>
+            <span>Nova 782 Campus may use these details to reply to my enquiry. <a href="/privacy" className="link">Privacy information</a></span></label>
           {error("consent")}
         </div>
         <div className="sm:col-span-2"><button type="submit" className="btn btn-solid" disabled={state.kind === "sending"}>{state.kind === "sending" ? "Sending…" : "Send enquiry"}</button></div>

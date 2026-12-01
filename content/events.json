@@ -4,11 +4,11 @@
     "title": "General Convocation 2023",
     "date": "2023",
     "category": "Graduation",
-    "description": "BLC Campus's convocation and certification ceremony.",
+    "description": "Nova 782 Campus's convocation and certification ceremony.",
     "location": null,
     "gallery": "convocation-2023",
     "status": "past",
-    "sourceUrl": "https://www.blccampus.edu.lk/index.php/Pages/Pgallery/10"
+    "sourceUrl": null
   },
   {
     "id": "thai-pongal-2023",
@@ -19,7 +19,7 @@
     "location": null,
     "gallery": "thai-pongal-2023",
     "status": "past",
-    "sourceUrl": "https://www.blccampus.edu.lk/index.php/Gallery"
+    "sourceUrl": null
   },
   {
     "id": "new-year-2023",
@@ -30,7 +30,7 @@
     "location": null,
     "gallery": "new-year-2023",
     "status": "past",
-    "sourceUrl": "https://www.blccampus.edu.lk/index.php/Gallery"
+    "sourceUrl": null
   },
   {
     "id": "orientation-2020",
@@ -41,7 +41,7 @@
     "location": null,
     "gallery": "orientation-2020",
     "status": "past",
-    "sourceUrl": "https://www.blccampus.edu.lk/index.php/Pages/Gallery/1"
+    "sourceUrl": null
   },
   {
     "id": "vaani-vizha-2019",
@@ -52,7 +52,7 @@
     "location": null,
     "gallery": "vaani-vizha-2019",
     "status": "past",
-    "sourceUrl": "https://www.blccampus.edu.lk/index.php/Pages/Gallery/2"
+    "sourceUrl": null
   },
   {
     "id": "christmas-2019",
@@ -63,6 +63,6 @@
     "location": null,
     "gallery": "christmas-2019",
     "status": "past",
-    "sourceUrl": "https://www.blccampus.edu.lk/index.php/Pages/Gallery/4"
+    "sourceUrl": null
   }
 ]

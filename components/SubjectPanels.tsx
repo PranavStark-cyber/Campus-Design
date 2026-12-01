@@ -19,9 +19,9 @@ export function SubjectPanels({ programs }: { programs: ProgramListing[] }) {
         const courses = programs.filter((p) => p.school === s.id);
         return (
           <li key={s.id} data-reveal="zoom" style={{ "--delay": `${n * 0.12}s` } as React.CSSProperties} className="panel on-dark relative isolate flex min-w-0 flex-col justify-end overflow-hidden rounded-2xl bg-navy text-white">
-            {m.exists && <Image src={m.src} alt={m.blcPhoto ? m.alt : `Illustrative image: ${m.illustrationAlt}`} fill sizes="(min-width: 1024px) 50vw, 100vw" className="panel-picture -z-20 object-cover" style={{ objectPosition: m.focus }} />}
+            {m.exists && <Image src={m.src} alt={m.nova782Photo ? m.alt : `Illustrative image: ${m.illustrationAlt}`} fill sizes="(min-width: 1024px) 50vw, 100vw" className="panel-picture -z-20 object-cover" style={{ objectPosition: m.focus }} />}
             <div aria-hidden className="absolute inset-0 -z-10 bg-linear-to-t from-navy from-30% via-navy/70 via-50% to-transparent to-80%" />
-            {m.exists && !m.blcPhoto && <span className="absolute right-3 top-3 rounded bg-black/75 px-2 py-0.5 text-[0.72rem]">Illustrative image</span>}
+            {m.exists && !m.nova782Photo && <span className="absolute right-3 top-3 rounded bg-black/75 px-2 py-0.5 text-[0.72rem]">Illustrative image</span>}
             <div className="p-5 pt-40 sm:p-6 sm:pt-44">
               <span aria-hidden className="mb-4 grid h-12 w-12 -skew-x-12 place-items-center rounded bg-accent"><Icon size={22} className="skew-x-12" /></span>
               <h3 className="!text-[1.4rem] [text-shadow:0_1px_10px_rgb(2_36_77/.8)]"><Link href={`/programs?school=${s.id}`} className="hover:underline max-sm:after:absolute max-sm:after:inset-0">{s.name}</Link></h3>

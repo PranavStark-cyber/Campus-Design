@@ -8,7 +8,7 @@ import { pageMeta } from "@/lib/seo";
 import { canShow } from "@/lib/site";
 import { schools } from "@/lib/taxonomy";
 
-export const metadata = pageMeta("About BLC Campus", "The history, vision, mission and approach of BLC Campus, a private higher education institution in Jaffna founded by Dr. V. Amalraj.", "/about");
+export const metadata = pageMeta("About Nova 782 Campus", "The history, vision, mission and approach of Nova 782 Campus, a private higher education institution in Meridian City founded by Dr. Rowan Vale.", "/about");
 
 const Block = ({ id, title, children }: { id: string; title: string; children: React.ReactNode }) => (
   <section id={id} aria-labelledby={`${id}-h`} className="grid gap-6 border-t border-line py-12 lg:grid-cols-[1fr_2fr] lg:gap-16">
@@ -20,11 +20,11 @@ const Block = ({ id, title, children }: { id: string; title: string; children: R
 export default function About() {
   return (
     <>
-      <PageHeader title="About BLC Campus" intro={institution.shortDescription} crumbs={[["About", "/about"]]} />
+      <PageHeader title="About Nova 782 Campus" intro={institution.shortDescription} crumbs={[["About", "/about"]]} />
       <div className="wrap pt-10">
         <Photo slot="about-campus" art="row" aspect="aspect-[21/9]" className="mb-10" />
         <Block id="overview" title="Our institution">
-          <p>BLC Campus offers courses in Jaffna intended to be recognised locally and internationally, helping students pursue tertiary education they might otherwise miss. Confirm the recognition of your own course before you enrol.</p>
+          <p>Nova 782 Campus offers courses in Meridian City intended to be recognised locally and internationally, helping students pursue tertiary education they might otherwise miss. Confirm the recognition of your own course before you enrol.</p>
           <p className="mt-4">Full-time programs and weekend courses are offered. {institution.support}</p>
         </Block>
         <Block id="history" title="History">
@@ -57,7 +57,7 @@ export default function About() {
               ))}</ul>
               <ReviewNote className="mt-4">Names and roles come from the current website and may date from 2021. Confirm who serves today and that each person agrees to be listed.</ReviewNote>
             </>
-          ) : <p>BLC Campus was founded by {institution.founder}. For governance enquiries, <Link href="/contact" className="link">contact the campus</Link>.</p>}
+          ) : <p>Nova 782 Campus was founded by {institution.founder}. For governance enquiries, <Link href="/contact" className="link">contact the campus</Link>.</p>}
         </Block>
         <Block id="staff" title="Academic staff">
           {staff.length ? (

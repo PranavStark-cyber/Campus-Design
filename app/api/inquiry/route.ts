@@ -43,7 +43,7 @@ export async function POST(request: Request) {
   const client = request.headers.get("x-forwarded-for")?.split(",")[0].trim() || "unknown";
   if (limited(client)) return reply(429, { ok: false, message: "Too many enquiries from this connection. Try again in a few minutes." });
 
-  const reference = `BLC-${randomUUID().slice(0, 8).toUpperCase()}`;
+  const reference = `N782-${randomUUID().slice(0, 8).toUpperCase()}`;
   const program = getProgram(d.program)?.title ?? "Not decided";
   const kind = d.type === "application" ? "Application enquiry" : "Course enquiry";
   try {

@@ -111,11 +111,11 @@
     "September"
   ],
   "image": null,
-  "sourceUrl": "https://www.blccampus.edu.lk/index.php/Pages/Course/8",
   "retrieved": "2026-11-28",
   "verificationStatus": "needs-confirmation",
   "reviewNotes": [
     "The course page describes this as a program of Lincoln University College but does not name an awarding body. Confirm both, and that the agreement is current. The university wording on that page uses the title Business Administration.",
     "The page title says Business Management but its description says Business Administration. Confirm the official title."
-  ]
+  ],
+  "sourceUrl": "#"
 }

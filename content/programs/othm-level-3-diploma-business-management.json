@@ -67,10 +67,10 @@
     "September"
   ],
   "image": null,
-  "sourceUrl": "https://www.blccampus.edu.lk/index.php/Pages/Course/18",
   "retrieved": "2026-11-28",
   "verificationStatus": "needs-confirmation",
   "reviewNotes": [
     "Minimum duration is shown as '06' with no unit, so duration is not published here."
-  ]
+  ],
+  "sourceUrl": "#"
 }

@@ -7,7 +7,7 @@ import { admissionSteps } from "@/lib/admissions";
 import { pageMeta } from "@/lib/seo";
 import { levels } from "@/lib/taxonomy";
 
-export const metadata = pageMeta("Admissions", "How to apply to BLC Campus in Jaffna: choose a program, check entry requirements, contact admissions and enrol. Intakes listed for January, May and September.", "/admissions");
+export const metadata = pageMeta("Admissions", "How to apply to Nova 782 Campus in Meridian City: choose a program, check entry requirements, contact admissions and enrol. Intakes listed for January, May and September.", "/admissions");
 
 export default function Admissions() {
   const list = programListings();
@@ -19,7 +19,7 @@ export default function Admissions() {
 
       <section aria-labelledby="steps" className="wrap section">
         <h2 id="steps">How to apply</h2>
-        <ReviewNote className="mt-4">BLC Campus does not publish its admissions process. These six steps are a proposal; please correct them.</ReviewNote>
+        <ReviewNote className="mt-4">Nova 782 Campus does not publish its admissions process. These six steps are a proposal; please correct them.</ReviewNote>
         <ol className="mt-8 border-t border-line">
           {admissionSteps.map(({ title, text, link }, i) => (
             <li key={title} className="grid grid-cols-[3.5rem_1fr] gap-x-4 border-b border-line py-6 md:grid-cols-[6rem_18rem_1fr]">

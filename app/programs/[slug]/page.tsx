@@ -18,7 +18,7 @@ export const generateStaticParams = () => programs.map((p) => ({ slug: p.slug })
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }) {
   const p = getProgram((await params).slug);
   if (!p) return {};
-  return pageMeta(p.title, `${p.summary} Study in Jaffna at BLC Campus.`.slice(0, 160), `/programs/${p.slug}`);
+  return pageMeta(p.title, `${p.summary} Study in Meridian City at Nova 782 Campus.`.slice(0, 160), `/programs/${p.slug}`);
 }
 
 const Section = ({ title, children }: { title: string; children: React.ReactNode }) => (
@@ -49,7 +49,7 @@ export default async function ProgramPage({ params }: { params: Promise<{ slug: 
     <>
       <JsonLd data={{
         "@context": "https://schema.org", "@type": "Course", name: p.title, description: p.summary, url: `${siteUrl}/programs/${p.slug}`,
-        provider: { "@type": "EducationalOrganization", name: "BLC Campus", url: siteUrl },
+        provider: { "@type": "EducationalOrganization", name: "Nova 782 Campus", url: siteUrl },
         ...(p.entryRequirements.length ? { coursePrerequisites: p.entryRequirements.join(" ") } : {}),
       }} />
       <PageHeader title={p.title} intro={p.summary} crumbs={[["Programs", "/programs"], [p.title, `/programs/${p.slug}`]]}>

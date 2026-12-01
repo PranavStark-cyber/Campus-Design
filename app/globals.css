@@ -1,6 +1,6 @@
 @import "tailwindcss";
 
-/* Brand red and blue are the values supplied by BLC. The other colours are supporting shades. */
+/* Brand red and blue are the values supplied by Nova 782. The other colours are supporting shades. */
 @theme {
   --color-brand: #013b80;
   --color-accent: #b91f24;

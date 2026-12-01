@@ -6,7 +6,7 @@ import { MapPin } from "lucide-react";
 export function MapEmbed({ embed, link }: { embed: string; link: string }) {
   const [show, setShow] = useState(false);
   return show ? (
-    <iframe src={embed} title="Map showing BLC Campus in Jaffna" className="h-[26rem] w-full border-0" loading="lazy" referrerPolicy="strict-origin-when-cross-origin" allowFullScreen />
+    <iframe src={embed} title="Map showing Nova 782 Campus" className="h-[26rem] w-full border-0" loading="lazy" referrerPolicy="strict-origin-when-cross-origin" allowFullScreen />
   ) : (
     <div className="flex min-h-72 flex-col items-center justify-center gap-4 bg-mist p-6 text-center">
       <MapPin aria-hidden size={34} className="text-brand" />

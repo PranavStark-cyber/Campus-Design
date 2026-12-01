@@ -6,7 +6,7 @@ export function pageMeta(title: string, description: string, path: string): Meta
     title,
     description,
     alternates: { canonical: path },
-    openGraph: { title, description, url: path, siteName: "BLC Campus", locale: "en_LK", type: "website", images: ["/opengraph-image"] },
+    openGraph: { title, description, url: path, siteName: "Nova 782 Campus", locale: "en_LK", type: "website", images: ["/opengraph-image"] },
     twitter: { card: "summary_large_image", title, description, images: ["/opengraph-image"] },
   };
 }

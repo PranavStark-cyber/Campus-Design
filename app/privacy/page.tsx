@@ -4,7 +4,7 @@ import { ReviewNote } from "@/components/ReviewNote";
 import { institution } from "@/lib/content";
 import { pageMeta } from "@/lib/seo";
 
-export const metadata = pageMeta("Privacy information", "How this website handles the details you send to BLC Campus.", "/privacy");
+export const metadata = pageMeta("Privacy information", "How this website handles the details you send to Nova 782 Campus.", "/privacy");
 
 export default function Privacy() {
   return (
@@ -12,9 +12,9 @@ export default function Privacy() {
       <PageHeader title="Privacy information" crumbs={[["Privacy", "/privacy"]]} />
       <div className="wrap section">
         <div className="max-w-2xl">
-          <ReviewNote className="mb-8">This is a factual draft of how the website behaves, not a legal policy. Have it reviewed against Sri Lanka’s Personal Data Protection Act and add the retention period and responsible officer.</ReviewNote>
+          <ReviewNote className="mb-8">This is a factual draft of how the website behaves, not a legal policy. Have it reviewed against Exampleland’s Personal Data Protection Act and add the retention period and responsible officer.</ReviewNote>
           <h2 className="!text-3xl">What the enquiry form collects</h2>
-          <p className="mt-3">Your name, email address, optional telephone number, program of interest and message. The details are sent to BLC Campus so that it can reply. This website does not store them in its own database.</p>
+          <p className="mt-3">Your name, email address, optional telephone number, program of interest and message. The details are sent to Nova 782 Campus so that it can reply. This website does not store them in its own database.</p>
           <h2 className="mt-9 !text-3xl">Cookies and tracking</h2>
           <p className="mt-3">This website sets no advertising or analytics cookies. To limit misuse of the form, the server briefly holds the connection’s network address in memory. The hosting provider may keep standard server logs.</p>
           <h2 className="mt-9 !text-3xl">Third parties</h2>

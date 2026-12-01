@@ -6,7 +6,7 @@ import { ReviewNote } from "@/components/ReviewNote";
 import { testimonials } from "@/lib/content";
 import { pageMeta } from "@/lib/seo";
 
-export const metadata = pageMeta("Student stories", "Experiences, achievements and graduate journeys from BLC Campus students, published with their permission.", "/student-stories");
+export const metadata = pageMeta("Student stories", "Experiences, achievements and graduate journeys from Nova 782 Campus students, published with their permission.", "/student-stories");
 
 export default function Stories() {
   return (

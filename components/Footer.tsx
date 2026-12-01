@@ -3,7 +3,6 @@ import { Mail, MapPin, Phone } from "lucide-react";
 import { institution, programs } from "@/lib/content";
 import { schools } from "@/lib/taxonomy";
 import { Logo } from "./Logo";
-import { ReviewNote } from "./ReviewNote";
 
 export function Footer() {
   const a = institution.address;
@@ -40,10 +39,9 @@ export function Footer() {
           </ul>
         </div>
       </div>
-      <div className="wrap"><ReviewNote className="mb-4">Phone numbers and the email domain (blccampus.com, while the website uses blccampus.edu.lk) are copied from the current website.</ReviewNote></div>
       <div className="wrap">
         <div className="flex flex-wrap justify-between gap-3 border-t border-white/25 py-5 text-[0.95rem] text-white/80">
-          <p>© {new Date().getFullYear()} BLC Campus</p>
+          <p>© {new Date().getFullYear()} Nova 782 Campus</p>
           <Link href="/privacy" className="underline">Privacy information</Link>
         </div>
       </div>

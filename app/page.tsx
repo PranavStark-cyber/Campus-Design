@@ -19,8 +19,8 @@ import { canShow } from "@/lib/site";
 import { levelName, levels, schools } from "@/lib/taxonomy";
 
 export const metadata = {
-  ...pageMeta("BLC Campus | Higher education in Jaffna", "Find business, IT and English teaching courses in Jaffna by what you have already completed. OTHM diplomas, Higher Diplomas and degrees.", "/"),
-  title: { absolute: "BLC Campus | Higher education in Jaffna" },
+  ...pageMeta("Nova 782 Campus | Higher education in Meridian City", "Find business, IT and English teaching courses in Meridian City by what you have already completed. OTHM diplomas, Higher Diplomas and degrees.", "/"),
+  title: { absolute: "Nova 782 Campus | Higher education in Meridian City" },
 };
 
 const featured = [
@@ -64,15 +64,15 @@ export default function Home() {
           artClass="inset-x-4 bottom-8 h-64 w-[calc(100%-2rem)] sm:h-80 lg:bottom-14 lg:left-auto lg:right-4 lg:h-[calc(100%-4.5rem)] lg:w-[48%]" />
         <div className="wrap">
           <div className="pb-[19rem] pt-12 sm:pb-[23rem] lg:flex lg:min-h-[38rem] lg:w-[52%] lg:flex-col lg:justify-center lg:pb-28 lg:pt-16">
-            <p className="enter eyebrow !text-blush">Higher education in Jaffna</p>
+            <p className="enter eyebrow !text-blush">Higher education in Meridian City</p>
             <h1 id="hero-title" className="enter-title !text-[clamp(2.4rem,1.2rem+4.8vw,4.3rem)] !font-extrabold">
               Build your future{" "}
               <span className="relative isolate inline-block whitespace-nowrap px-3">
                 <span aria-hidden className="wipe absolute inset-y-1 left-0 right-0 -z-10 -skew-x-12 bg-accent" />
-                in Jaffna
+                in Meridian City
               </span>
             </h1>
-            <p className="enter lede mt-6 text-white/90 [--delay:.15s]">Study business, information technology or English teaching at BLC Campus, from OTHM diplomas to bachelor’s degrees.</p>
+            <p className="enter lede mt-6 text-white/90 [--delay:.15s]">Study business, information technology or English teaching at Nova 782 Campus, from OTHM diplomas to bachelor’s degrees.</p>
             <div className="enter mt-8 flex flex-wrap gap-3 [--delay:.3s]">
               <Link href="/programs" className="btn btn-accent">Explore programs<ArrowRight aria-hidden size={18} /></Link>
               <Link href="/contact?type=application" className="btn btn-line">Apply now</Link>
@@ -125,8 +125,8 @@ export default function Home() {
         <Photo unveil slot="home-intro" art="row" aspect="aspect-[4/3] md:aspect-[21/9] lg:aspect-auto" className="lg:min-h-[32rem]" sizes="(min-width: 1024px) 50vw, 100vw" />
         <div className="px-[clamp(1rem,4vw,4rem)] py-14 lg:py-20">
           <div data-reveal className="max-w-xl">
-            <p className="eyebrow !text-blush">About BLC Campus</p>
-            <h2 id="intro">A campus that grew with Jaffna’s need to study further</h2>
+            <p className="eyebrow !text-blush">About Nova 782 Campus</p>
+            <h2 id="intro">A campus that grew with Meridian City’s need to study further</h2>
             {institution.history.map((p) => <p key={p} className="mt-4 text-white/90">{p}</p>)}
             <blockquote className="mt-6 border-l-4 border-white/60 pl-4 font-display text-[1.15rem] font-semibold leading-snug">“{institution.mission}.”<footer className="mt-1 font-sans text-[0.95rem] font-normal text-white/80">Our mission</footer></blockquote>
             <p className="mt-6 flex items-start gap-2 text-white/90"><MapPin aria-hidden size={20} className="mt-1 shrink-0" />{institution.address.street}, {institution.address.city}</p>
@@ -155,7 +155,7 @@ export default function Home() {
             <div><p className="eyebrow">Admissions</p><h2 id="journey">Your route to enrolment</h2></div>
             <Link href="/admissions" className="link font-semibold">Entry requirements and intakes</Link>
           </div>
-          <ReviewNote className="mt-5">BLC Campus does not publish its admissions process. These six steps are a proposal; please correct them.</ReviewNote>
+          <ReviewNote className="mt-5">Nova 782 Campus does not publish its admissions process. These six steps are a proposal; please correct them.</ReviewNote>
           <Journey />
         </div>
       </section>
@@ -163,7 +163,7 @@ export default function Home() {
       <section aria-labelledby="why" className="slant-top on-dark section bg-navy text-white">
         <div className="wrap">
           <p className="eyebrow !text-blush">Our commitments</p>
-          <h2 id="why">Why BLC Campus</h2>
+          <h2 id="why">Why Nova 782 Campus</h2>
           <Spotlight className="mosaic mt-10">
             <div data-reveal="zoom" className="mosaic-picture overflow-hidden rounded-2xl">
               <Photo slot="home-why" art="row" aspect="" className="h-full min-h-64" sizes="(min-width: 1024px) 40rem, 100vw" />
@@ -271,7 +271,7 @@ export default function Home() {
               </div>
             ) : (
               <>
-                <p className="mt-4 text-white/90">We publish student stories only with the student’s permission. Do you study or have you studied at BLC Campus?</p>
+                <p className="mt-4 text-white/90">We publish student stories only with the student’s permission. Do you study or have you studied at Nova 782 Campus?</p>
                 <p className="mt-6"><Link href="/student-stories" className="btn bg-white text-brand hover:bg-mist">Share your story<ArrowRight aria-hidden size={18} /></Link></p>
               </>
             )}
