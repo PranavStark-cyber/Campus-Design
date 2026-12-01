@@ -1,0 +1,68 @@
+[
+  {
+    "id": "convocation-2023",
+    "title": "General Convocation 2023",
+    "date": "2023",
+    "category": "Graduation",
+    "description": "BLC Campus's convocation and certification ceremony.",
+    "location": null,
+    "gallery": "convocation-2023",
+    "status": "past",
+    "sourceUrl": "https://www.blccampus.edu.lk/index.php/Pages/Pgallery/10"
+  },
+  {
+    "id": "thai-pongal-2023",
+    "title": "Thai Pongal celebration",
+    "date": "2023",
+    "category": "Celebration",
+    "description": "Thai Pongal celebration on campus.",
+    "location": null,
+    "gallery": "thai-pongal-2023",
+    "status": "past",
+    "sourceUrl": "https://www.blccampus.edu.lk/index.php/Gallery"
+  },
+  {
+    "id": "new-year-2023",
+    "title": "New Year celebration",
+    "date": "2023",
+    "category": "Celebration",
+    "description": "New Year celebration on campus.",
+    "location": null,
+    "gallery": "new-year-2023",
+    "status": "past",
+    "sourceUrl": "https://www.blccampus.edu.lk/index.php/Gallery"
+  },
+  {
+    "id": "orientation-2020",
+    "title": "Orientation program",
+    "date": "2020-02-15",
+    "category": "Academic",
+    "description": "Orientation for new students.",
+    "location": null,
+    "gallery": "orientation-2020",
+    "status": "past",
+    "sourceUrl": "https://www.blccampus.edu.lk/index.php/Pages/Gallery/1"
+  },
+  {
+    "id": "vaani-vizha-2019",
+    "title": "Vaani Vizha",
+    "date": "2019-10-09",
+    "category": "Celebration",
+    "description": "Vaani Vizha celebration on campus.",
+    "location": null,
+    "gallery": "vaani-vizha-2019",
+    "status": "past",
+    "sourceUrl": "https://www.blccampus.edu.lk/index.php/Pages/Gallery/2"
+  },
+  {
+    "id": "christmas-2019",
+    "title": "Christmas celebration",
+    "date": "2019-12-25",
+    "category": "Celebration",
+    "description": "Christmas on campus.",
+    "location": null,
+    "gallery": "christmas-2019",
+    "status": "past",
+    "sourceUrl": "https://www.blccampus.edu.lk/index.php/Pages/Gallery/4"
+  }
+]

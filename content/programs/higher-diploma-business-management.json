@@ -1,0 +1,121 @@
+{
+  "slug": "higher-diploma-business-management",
+  "title": "Higher Diploma in Business Management",
+  "school": "business",
+  "level": "higher-diploma",
+  "qualification": "Higher Diploma",
+  "duration": "Minimum 18 months",
+  "studyMode": null,
+  "awardingInstitution": null,
+  "universityProgram": "Lincoln University College, Malaysia",
+  "summary": "A higher diploma in management, communication, accounting, marketing, law and economics.",
+  "overview": [
+    "The program helps students build academic and technical skills for future managerial roles, with knowledge of business and of their chosen subject areas."
+  ],
+  "aims": [
+    "Build business and economics knowledge for managerial and executive roles",
+    "Develop understanding of current business and economic issues",
+    "Apply current technology to the management of organisations",
+    "Meet the workforce needs of the private and public sectors",
+    "Encourage knowledge sharing with students from other schools",
+    "Develop physical fitness and discipline"
+  ],
+  "entryRequirements": [
+    "Three passes in GCE Advanced Level, any stream; or",
+    "GCE Ordinary Level with a foundation course"
+  ],
+  "entryRoutes": [
+    {
+      "from": "al",
+      "note": "Three A/L passes in any stream"
+    },
+    {
+      "from": "ol",
+      "note": "With a foundation course"
+    }
+  ],
+  "modules": [
+    {
+      "code": "BBA 1113",
+      "title": "Business English I",
+      "credits": 3
+    },
+    {
+      "code": "BBA 1123",
+      "title": "Business Communication",
+      "credits": 3
+    },
+    {
+      "code": "BBA 1133",
+      "title": "Principles of Management",
+      "credits": 3
+    },
+    {
+      "code": "BBA 1143",
+      "title": "Introduction to Accounting",
+      "credits": 3
+    },
+    {
+      "code": "BBA 1153",
+      "title": "Fundamentals of Computer Principles and Programming",
+      "credits": 3
+    },
+    {
+      "code": "BBA 1223",
+      "title": "Principles of Marketing",
+      "credits": 3
+    },
+    {
+      "code": "BBA 1233",
+      "title": "Internet Fundamentals and Applications",
+      "credits": 3
+    },
+    {
+      "code": "BBA 1263",
+      "title": "Sociology",
+      "credits": 3
+    },
+    {
+      "code": "BBA 1323",
+      "title": "Business Law",
+      "credits": 3
+    },
+    {
+      "code": "BBA 2413",
+      "title": "Microeconomics",
+      "credits": 3
+    },
+    {
+      "code": "BBA 2423",
+      "title": "Project Management",
+      "credits": 3
+    }
+  ],
+  "modulesNote": null,
+  "credits": null,
+  "careerOpportunities": [
+    "Marketing consultant",
+    "Investment banker",
+    "Business adviser",
+    "Management consultant",
+    "Commodities trader",
+    "General manager",
+    "Training manager",
+    "Small business operator"
+  ],
+  "levelComparison": null,
+  "fees": null,
+  "intakes": [
+    "January",
+    "May",
+    "September"
+  ],
+  "image": null,
+  "sourceUrl": "https://www.blccampus.edu.lk/index.php/Pages/Course/8",
+  "retrieved": "2026-11-28",
+  "verificationStatus": "needs-confirmation",
+  "reviewNotes": [
+    "The course page describes this as a program of Lincoln University College but does not name an awarding body. Confirm both, and that the agreement is current. The university wording on that page uses the title Business Administration.",
+    "The page title says Business Management but its description says Business Administration. Confirm the official title."
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "slug": "othm-level-3-foundation-diploma-information-technology",
+  "title": "OTHM Level 3 Foundation Diploma in Information Technology",
+  "school": "technology",
+  "level": "othm",
+  "qualification": "OTHM Level 3 Foundation Diploma",
+  "duration": "Minimum 6 months",
+  "studyMode": null,
+  "awardingInstitution": "OTHM",
+  "universityProgram": null,
+  "summary": "A six-unit starting qualification in computer systems, web development, networks and cyber security.",
+  "overview": [
+    "Six mandatory units totalling 60 credits, with 600 hours of Total Qualification Time including 240 guided learning hours."
+  ],
+  "aims": [],
+  "entryRequirements": [
+    "Minimum age 16",
+    "No set entry qualification; the centre confirms that each learner can study at this level",
+    "Offered in English. Learners not from a majority English-speaking country need evidence of English proficiency."
+  ],
+  "entryRoutes": [
+    {
+      "from": "ol",
+      "note": "From age 16, with no set entry qualification"
+    }
+  ],
+  "modules": [
+    {
+      "code": "L/618/6090",
+      "title": "Computer Systems",
+      "credits": 10
+    },
+    {
+      "code": "R/618/6091",
+      "title": "Coding and Website Development",
+      "credits": 10
+    },
+    {
+      "code": "Y/618/6092",
+      "title": "Networks",
+      "credits": 10
+    },
+    {
+      "code": "M/618/6096",
+      "title": "Mobile Communications",
+      "credits": 10
+    },
+    {
+      "code": "T/618/6097",
+      "title": "Cyber Security",
+      "credits": 10
+    },
+    {
+      "code": "A/618/6098",
+      "title": "Social Media for Business",
+      "credits": 10
+    }
+  ],
+  "modulesNote": null,
+  "credits": 60,
+  "careerOpportunities": [],
+  "levelComparison": "The course page quotes OTHM's description of Level 3 qualifications as equivalent to GCE AS and A Levels.",
+  "fees": null,
+  "intakes": [
+    "January",
+    "May",
+    "September"
+  ],
+  "image": null,
+  "sourceUrl": "https://www.blccampus.edu.lk/index.php/Pages/Course/17",
+  "retrieved": "2026-11-28",
+  "verificationStatus": "needs-confirmation",
+  "reviewNotes": [
+    "Confirm awarding arrangement and centre approval with OTHM.",
+    "Awarding organisation is taken from the course title; the page may not name it separately."
+  ]
+}

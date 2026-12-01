@@ -1,0 +1,60 @@
+{
+  "slug": "bachelor-computer-science-network-cybersecurity",
+  "title": "Bachelor of Computer Science (Hons) (Network Technology and Cybersecurity)",
+  "school": "technology",
+  "level": "bachelor",
+  "qualification": "Bachelor's degree (Honours)",
+  "duration": "Minimum 36 months",
+  "studyMode": null,
+  "awardingInstitution": null,
+  "universityProgram": null,
+  "summary": "An honours degree in designing, running and securing computer networks, with laboratory work on networking equipment.",
+  "overview": [
+    "The program prepares graduates to manage networks and keep them secure. Laboratory work covers network operating systems, network management and implementation using networking equipment.",
+    "Topics include Cisco routing and switching, security appliances, ethical hacking, vulnerability analysis, penetration testing and data encryption. Optional final-year areas include server administration, Linux and Unix administration, emerging web technologies, cloud computing and SAP administration."
+  ],
+  "aims": [
+    "Design, implement, manage and operate secure networks at a professional level",
+    "Identify network security threats and develop defence strategies",
+    "Install, secure and maintain computer systems and networks for business and industry"
+  ],
+  "entryRequirements": [
+    "Three passes in GCE Advanced Level, any stream; or",
+    "GCE Ordinary Level with a degree foundation program"
+  ],
+  "entryRoutes": [
+    {
+      "from": "al",
+      "note": "Three A/L passes in any stream"
+    },
+    {
+      "from": "ol",
+      "note": "With a degree foundation program"
+    }
+  ],
+  "modules": [],
+  "modulesNote": null,
+  "credits": null,
+  "careerOpportunities": [
+    "Network manager",
+    "Network analyst",
+    "Network administrator",
+    "Systems administrator",
+    "IT security specialist",
+    "IT support engineer"
+  ],
+  "levelComparison": null,
+  "fees": null,
+  "intakes": [
+    "January",
+    "May",
+    "September"
+  ],
+  "image": null,
+  "sourceUrl": "https://www.blccampus.edu.lk/index.php/Pages/Course/14",
+  "retrieved": "2026-11-28",
+  "verificationStatus": "needs-confirmation",
+  "reviewNotes": [
+    "Subject table is empty and no awarding body is shown on the source page."
+  ]
+}

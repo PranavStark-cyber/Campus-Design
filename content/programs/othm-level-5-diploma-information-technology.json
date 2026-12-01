@@ -1,0 +1,84 @@
+{
+  "slug": "othm-level-5-diploma-information-technology",
+  "title": "OTHM Level 5 Diploma in Information Technology",
+  "school": "technology",
+  "level": "othm",
+  "qualification": "OTHM Level 5 Diploma",
+  "duration": "Minimum 8 months",
+  "studyMode": null,
+  "awardingInstitution": "OTHM",
+  "universityProgram": null,
+  "summary": "Six advanced units in software engineering, databases, systems design, networks and IT project management.",
+  "overview": [
+    "Six mandatory units totalling 120 credits, with 1,200 hours of Total Qualification Time including 480 guided learning hours."
+  ],
+  "aims": [],
+  "entryRequirements": [
+    "A relevant Level 4 diploma on the NQF, QCF or RQF framework, or equivalent",
+    "Minimum age 18 at the start of the course",
+    "Learners not from a majority English-speaking country need evidence of English proficiency."
+  ],
+  "entryRoutes": [
+    {
+      "from": "l4",
+      "note": "A relevant Level 4 diploma or equivalent; aged 18 or over"
+    }
+  ],
+  "modules": [
+    {
+      "code": "K/617/2276",
+      "title": "Software Engineering",
+      "credits": 20
+    },
+    {
+      "code": "H/617/2275",
+      "title": "Database Systems",
+      "credits": 20
+    },
+    {
+      "code": "D/617/2274",
+      "title": "Advanced Systems Analysis and Design",
+      "credits": 20
+    },
+    {
+      "code": "Y/617/2273",
+      "title": "Management Information Systems",
+      "credits": 20
+    },
+    {
+      "code": "R/617/2272",
+      "title": "Network Information Systems",
+      "credits": 20
+    },
+    {
+      "code": "L/617/2271",
+      "title": "IT Project Management",
+      "credits": 20
+    }
+  ],
+  "modulesNote": null,
+  "credits": 120,
+  "careerOpportunities": [
+    "Systems analyst or engineer",
+    "Network engineer",
+    "Database engineer",
+    "Computer specialist",
+    "Data analyst",
+    "Information engineer"
+  ],
+  "levelComparison": "The course page states that this Level 5 qualification is assessed as equivalent to Foundation Degrees, Higher National Diplomas and the second year of a three-year UK bachelor's degree.",
+  "fees": null,
+  "intakes": [
+    "January",
+    "May",
+    "September"
+  ],
+  "image": null,
+  "sourceUrl": "https://www.blccampus.edu.lk/index.php/Pages/Course/16",
+  "retrieved": "2026-11-28",
+  "verificationStatus": "needs-confirmation",
+  "reviewNotes": [
+    "Confirm awarding arrangement and centre approval with OTHM.",
+    "Awarding organisation is taken from the course title; the page may not name it separately."
+  ]
+}

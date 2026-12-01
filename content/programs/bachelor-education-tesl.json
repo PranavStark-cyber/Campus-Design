@@ -1,0 +1,63 @@
+{
+  "slug": "bachelor-education-tesl",
+  "title": "Bachelor of Education (Teaching of English as a Second Language)",
+  "school": "language",
+  "level": "bachelor",
+  "qualification": "Bachelor of Education",
+  "duration": "Minimum 36 months",
+  "studyMode": null,
+  "awardingInstitution": null,
+  "universityProgram": null,
+  "summary": "A degree in teaching English as a second language, combining teaching methods and practice with the study of education.",
+  "overview": [
+    "The program builds academic and practical skills for teaching English, joining teaching methods and practice with analytical tools from education."
+  ],
+  "aims": [
+    "Introduce the foundations of learning English as a second language",
+    "Prepare teachers who respond to the needs of ESL classrooms",
+    "Build language proficiency and teaching skills",
+    "Examine current issues in English education",
+    "Develop responsible, well-rounded role models"
+  ],
+  "entryRequirements": [
+    "Three passes in GCE Advanced Level, any stream; or",
+    "GCE Ordinary Level with a degree foundation program"
+  ],
+  "entryRoutes": [
+    {
+      "from": "al",
+      "note": "Three A/L passes in any stream"
+    },
+    {
+      "from": "ol",
+      "note": "With a degree foundation program"
+    }
+  ],
+  "modules": [],
+  "modulesNote": null,
+  "credits": null,
+  "careerOpportunities": [
+    "High school teacher",
+    "School administrator",
+    "Librarian",
+    "Guidance counsellor",
+    "Training and development specialist",
+    "Instructional coordinator",
+    "Social worker"
+  ],
+  "levelComparison": null,
+  "fees": null,
+  "intakes": [
+    "January",
+    "May",
+    "September"
+  ],
+  "image": null,
+  "sourceUrl": "https://www.blccampus.edu.lk/index.php/Pages/Course/10",
+  "retrieved": "2026-11-28",
+  "verificationStatus": "needs-confirmation",
+  "reviewNotes": [
+    "Subject table is empty and no awarding body is shown.",
+    "Confirm that listed careers need no further professional qualification."
+  ]
+}

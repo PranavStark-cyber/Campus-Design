@@ -1,0 +1,53 @@
+{
+  "slug": "higher-diploma-information-technology",
+  "title": "Higher Diploma in Information Technology",
+  "school": "technology",
+  "level": "higher-diploma",
+  "qualification": "Higher Diploma",
+  "duration": "Minimum 18 months",
+  "studyMode": null,
+  "awardingInstitution": null,
+  "universityProgram": null,
+  "summary": "A higher diploma in IT fundamentals: software, networks, web, databases and internet services.",
+  "overview": [
+    "The program covers the fundamentals of IT and how they are put into practice. It is both technical and people-oriented, taking in software, networks, web, databases and internet services alongside management, communication and human behaviour."
+  ],
+  "aims": [
+    "Understand how IT affects organisations and society",
+    "Apply knowledge through industry partnerships that support regional development",
+    "Develop communication, independence, creativity, critical judgement and ethical awareness"
+  ],
+  "entryRequirements": [
+    "Three passes in GCE Advanced Level, any stream; or",
+    "GCE Ordinary Level with an IT foundation course"
+  ],
+  "entryRoutes": [
+    {
+      "from": "al",
+      "note": "Three A/L passes in any stream"
+    },
+    {
+      "from": "ol",
+      "note": "With an IT foundation course"
+    }
+  ],
+  "modules": [],
+  "modulesNote": null,
+  "credits": null,
+  "careerOpportunities": [],
+  "levelComparison": null,
+  "fees": null,
+  "intakes": [
+    "January",
+    "May",
+    "September"
+  ],
+  "image": null,
+  "sourceUrl": "https://www.blccampus.edu.lk/index.php/Pages/Course/7",
+  "retrieved": "2026-11-28",
+  "verificationStatus": "needs-confirmation",
+  "reviewNotes": [
+    "Career list on the source page is headed as Bachelor of IT job types, so it is omitted.",
+    "No subjects or awarding body shown."
+  ]
+}

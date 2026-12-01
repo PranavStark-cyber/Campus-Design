@@ -1,0 +1,76 @@
+{
+  "slug": "othm-level-3-diploma-business-management",
+  "title": "OTHM Level 3 Diploma in Business Management",
+  "school": "business",
+  "level": "othm",
+  "qualification": "OTHM Level 3 Diploma",
+  "duration": null,
+  "studyMode": null,
+  "awardingInstitution": "OTHM",
+  "universityProgram": null,
+  "summary": "Six units introducing business practice: communication, the business environment, people, customers, finance and marketing.",
+  "overview": [
+    "The qualification covers practical business knowledge and skills. It comprises six mandatory units totalling 120 credits, with 1,200 hours of Total Qualification Time including 480 guided learning hours."
+  ],
+  "aims": [],
+  "entryRequirements": [
+    "Minimum age 16",
+    "No set entry qualification; the centre confirms that each learner can study at this level",
+    "Learners not from a majority English-speaking country need evidence of English proficiency."
+  ],
+  "entryRoutes": [
+    {
+      "from": "ol",
+      "note": "From age 16, with no set entry qualification"
+    }
+  ],
+  "modules": [
+    {
+      "code": "F/618/8192",
+      "title": "Communication for Business",
+      "credits": 20
+    },
+    {
+      "code": "J/618/8193",
+      "title": "The Business Environment",
+      "credits": 20
+    },
+    {
+      "code": "L/618/8194",
+      "title": "People Management",
+      "credits": 20
+    },
+    {
+      "code": "R/618/8195",
+      "title": "Customer Service",
+      "credits": 20
+    },
+    {
+      "code": "Y/618/8196",
+      "title": "Finance in Business",
+      "credits": 20
+    },
+    {
+      "code": "D/618/8197",
+      "title": "Marketing",
+      "credits": 20
+    }
+  ],
+  "modulesNote": null,
+  "credits": 120,
+  "careerOpportunities": [],
+  "levelComparison": "The course page states that OTHM treats Level 3 qualifications as academically equivalent to GCE AS and A Levels.",
+  "fees": null,
+  "intakes": [
+    "January",
+    "May",
+    "September"
+  ],
+  "image": null,
+  "sourceUrl": "https://www.blccampus.edu.lk/index.php/Pages/Course/18",
+  "retrieved": "2026-11-28",
+  "verificationStatus": "needs-confirmation",
+  "reviewNotes": [
+    "Minimum duration is shown as '06' with no unit, so duration is not published here."
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "slug": "othm-level-4-diploma-information-technology",
+  "title": "OTHM Level 4 Diploma in Information Technology",
+  "school": "technology",
+  "level": "othm",
+  "qualification": "OTHM Level 4 Diploma",
+  "duration": "Minimum 8 months",
+  "studyMode": null,
+  "awardingInstitution": "OTHM",
+  "universityProgram": null,
+  "summary": "Six units in cyber security, programming, systems analysis, web and mobile applications and networks.",
+  "overview": [
+    "Six mandatory units totalling 120 credits, with 1,200 hours of Total Qualification Time including 480 guided learning hours."
+  ],
+  "aims": [],
+  "entryRequirements": [
+    "Usually learners aged 18 or over, with one of the following:",
+    "A relevant Level 3 diploma or equivalent",
+    "GCE Advanced Level passes in two subjects, or equivalent",
+    "For mature learners over 21: relevant management experience, confirmed with the centre before registering"
+  ],
+  "entryRoutes": [
+    {
+      "from": "al",
+      "note": "Passes in two A/L subjects; usually aged 18 or over"
+    },
+    {
+      "from": "l3",
+      "note": "A relevant Level 3 diploma; usually aged 18 or over"
+    },
+    {
+      "from": "experience",
+      "note": "Aged over 21 with relevant management experience; confirm before registering"
+    }
+  ],
+  "modules": [
+    {
+      "code": "D/650/3383",
+      "title": "Cyber Security",
+      "credits": 20
+    },
+    {
+      "code": "F/650/3384",
+      "title": "Principles of Computer Programming",
+      "credits": 20
+    },
+    {
+      "code": "F/617/2266",
+      "title": "Systems Analysis and Design",
+      "credits": 20
+    },
+    {
+      "code": "H/650/3385",
+      "title": "Web and Mobile Applications",
+      "credits": 20
+    },
+    {
+      "code": "L/617/2268",
+      "title": "Computer and Network Technology",
+      "credits": 20
+    },
+    {
+      "code": "J/650/3386",
+      "title": "Managing Digital Information",
+      "credits": 20
+    }
+  ],
+  "modulesNote": null,
+  "credits": 120,
+  "careerOpportunities": [
+    "Systems analyst or engineer",
+    "Network engineer",
+    "Database engineer",
+    "Computer specialist",
+    "Data analyst",
+    "Information engineer"
+  ],
+  "levelComparison": "The course page states that OTHM Level 4 qualifications are comparable to a Higher National Certificate and year one of a three-year UK bachelor's degree.",
+  "fees": null,
+  "intakes": [
+    "January",
+    "May",
+    "September"
+  ],
+  "image": null,
+  "sourceUrl": "https://www.blccampus.edu.lk/index.php/Pages/Course/15",
+  "retrieved": "2026-11-28",
+  "verificationStatus": "needs-confirmation",
+  "reviewNotes": [
+    "Confirm awarding arrangement and centre approval with OTHM.",
+    "Awarding organisation is taken from the course title; the page may not name it separately."
+  ]
+}

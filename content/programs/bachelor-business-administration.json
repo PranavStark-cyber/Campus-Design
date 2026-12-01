@@ -1,0 +1,266 @@
+{
+  "slug": "bachelor-business-administration",
+  "title": "Bachelor (Hons) in Business Administration",
+  "school": "business",
+  "level": "bachelor",
+  "qualification": "Bachelor's degree (Honours)",
+  "duration": "Minimum 36 months",
+  "studyMode": null,
+  "awardingInstitution": null,
+  "universityProgram": "Lincoln University College, Malaysia",
+  "summary": "An honours degree covering management, accounting, marketing, law and economics, ending with a thesis.",
+  "overview": [
+    "The program builds academic and practical skills for future managerial roles, with broad knowledge of business and depth in the chosen subject areas."
+  ],
+  "aims": [
+    "Build business and economics knowledge for managerial and executive roles",
+    "Develop understanding of current business and economic issues",
+    "Apply current technology to the management of organisations",
+    "Prepare graduates for work in both the private and public sectors",
+    "Encourage knowledge sharing with students from other schools",
+    "Develop physical fitness and discipline"
+  ],
+  "entryRequirements": [
+    "Three passes in GCE Advanced Level, any stream; or",
+    "GCE Ordinary Level with a Business Management foundation program"
+  ],
+  "entryRoutes": [
+    {
+      "from": "al",
+      "note": "Three A/L passes in any stream"
+    },
+    {
+      "from": "ol",
+      "note": "With a Business Management foundation program"
+    }
+  ],
+  "modules": [
+    {
+      "code": null,
+      "title": "Business English I",
+      "credits": null
+    },
+    {
+      "code": null,
+      "title": "Business Communication",
+      "credits": null
+    },
+    {
+      "code": null,
+      "title": "Principles of Management",
+      "credits": null
+    },
+    {
+      "code": null,
+      "title": "Introduction to Accounting",
+      "credits": null
+    },
+    {
+      "code": null,
+      "title": "Fundamentals of Computer Principles and Programming",
+      "credits": null
+    },
+    {
+      "code": null,
+      "title": "Human Resources Management",
+      "credits": null
+    },
+    {
+      "code": null,
+      "title": "Principles of Marketing",
+      "credits": null
+    },
+    {
+      "code": null,
+      "title": "Internet Fundamentals and Applications",
+      "credits": null
+    },
+    {
+      "code": null,
+      "title": "Entrepreneurship",
+      "credits": null
+    },
+    {
+      "code": null,
+      "title": "Sociology",
+      "credits": null
+    },
+    {
+      "code": null,
+      "title": "Business Law",
+      "credits": null
+    },
+    {
+      "code": null,
+      "title": "Microeconomics",
+      "credits": null
+    },
+    {
+      "code": null,
+      "title": "Macroeconomics",
+      "credits": null
+    },
+    {
+      "code": null,
+      "title": "Project Management",
+      "credits": null
+    },
+    {
+      "code": null,
+      "title": "Introduction to Financial Accounting",
+      "credits": null
+    },
+    {
+      "code": null,
+      "title": "Consumer Behaviour",
+      "credits": null
+    },
+    {
+      "code": null,
+      "title": "Company Law",
+      "credits": null
+    },
+    {
+      "code": null,
+      "title": "E-Commerce",
+      "credits": null
+    },
+    {
+      "code": null,
+      "title": "Business Ethics",
+      "credits": null
+    },
+    {
+      "code": null,
+      "title": "Quantitative Methods",
+      "credits": null
+    },
+    {
+      "code": null,
+      "title": "International Business Management",
+      "credits": null
+    },
+    {
+      "code": null,
+      "title": "Management Information Systems",
+      "credits": null
+    },
+    {
+      "code": null,
+      "title": "Organisational Behaviour",
+      "credits": null
+    },
+    {
+      "code": null,
+      "title": "Production and Operations Management",
+      "credits": null
+    },
+    {
+      "code": null,
+      "title": "Retail Management",
+      "credits": null
+    },
+    {
+      "code": null,
+      "title": "Event Management",
+      "credits": null
+    },
+    {
+      "code": null,
+      "title": "Marketing Management",
+      "credits": null
+    },
+    {
+      "code": null,
+      "title": "Logistics and Supply Chain Management",
+      "credits": null
+    },
+    {
+      "code": null,
+      "title": "Target Economic Region",
+      "credits": null
+    },
+    {
+      "code": null,
+      "title": "Psychology",
+      "credits": null
+    },
+    {
+      "code": null,
+      "title": "Strategic Management",
+      "credits": null
+    },
+    {
+      "code": null,
+      "title": "Innovation Management for Global Competitiveness",
+      "credits": null
+    },
+    {
+      "code": null,
+      "title": "TQM and Six Sigma",
+      "credits": null
+    },
+    {
+      "code": null,
+      "title": "Business Research Methods",
+      "credits": null
+    },
+    {
+      "code": null,
+      "title": "Marketing Research",
+      "credits": null
+    },
+    {
+      "code": null,
+      "title": "Multinational Enterprise",
+      "credits": null
+    },
+    {
+      "code": null,
+      "title": "Finance",
+      "credits": null
+    },
+    {
+      "code": null,
+      "title": "Public Relations",
+      "credits": null
+    },
+    {
+      "code": null,
+      "title": "Seminar and Article Publications",
+      "credits": null
+    },
+    {
+      "code": null,
+      "title": "Bachelor's Thesis",
+      "credits": null
+    }
+  ],
+  "modulesNote": "Subject titles as listed on the official course page. Codes and credit values are omitted because the source repeats some codes and leaves others blank.",
+  "credits": null,
+  "careerOpportunities": [
+    "Marketing consultant",
+    "Investment banker",
+    "Business adviser",
+    "Management consultant",
+    "Commodities trader",
+    "General manager",
+    "Training manager",
+    "Small business operator"
+  ],
+  "levelComparison": null,
+  "fees": null,
+  "intakes": [
+    "January",
+    "May",
+    "September"
+  ],
+  "image": null,
+  "sourceUrl": "https://www.blccampus.edu.lk/index.php/Pages/Course/11",
+  "retrieved": "2026-11-28",
+  "verificationStatus": "needs-confirmation",
+  "reviewNotes": [
+    "The course page describes this as a program of Lincoln University College but does not name an awarding body. Confirm both, and that the agreement is current.",
+    "Source table repeats codes BBA 2553 and BBA 3813 and lacks codes for Finance and Public Relations."
+  ]
+}

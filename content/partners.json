@@ -1,0 +1,50 @@
+[
+  {
+    "id": "luc",
+    "name": "Lincoln University College",
+    "country": "Malaysia",
+    "type": "University",
+    "url": "https://www.lincoln.edu.my/",
+    "note": "Logo shown under “University Partners” on the BLC homepage. Two business course pages describe their programs as Lincoln University College programs."
+  },
+  {
+    "id": "qiup",
+    "name": "QIUP",
+    "country": "Malaysia",
+    "type": "University",
+    "url": "https://www.qiup.edu.my/",
+    "note": "Logo shown under “University Partners” on the BLC homepage."
+  },
+  {
+    "id": "othm",
+    "name": "OTHM",
+    "country": "United Kingdom",
+    "type": "Awarding organisation",
+    "url": "https://www.othm.org.uk/",
+    "note": "Logo shown under “University Partners” on the BLC homepage. Four listed courses are OTHM qualifications."
+  },
+  {
+    "id": "ibas",
+    "name": "IBAS Education",
+    "country": null,
+    "type": "Education organisation",
+    "url": null,
+    "note": "Logo shown under “University Partners” on the BLC homepage."
+  },
+  {
+    "id": "onsky",
+    "name": "OnSky Global",
+    "country": null,
+    "type": "Education organisation",
+    "url": null,
+    "note": "Logo shown under “University Partners” on the BLC homepage."
+  },
+  {
+    "id": "slfi",
+    "name": "Sri Lanka Foundation Institute",
+    "country": "Sri Lanka",
+    "type": "Learning centre agreement",
+    "url": null,
+    "note": "BLC announced an agreement, signed on 23 March 2021, to act as a learning centre in Jaffna District."
+  }
+]

@@ -1,0 +1,50 @@
+{
+  "slug": "higher-diploma-education-tesl",
+  "title": "Higher Diploma in Education (Teaching of English as a Second Language)",
+  "school": "language",
+  "level": "higher-diploma",
+  "qualification": "Higher Diploma",
+  "duration": "Minimum 18 months",
+  "studyMode": null,
+  "awardingInstitution": null,
+  "universityProgram": null,
+  "summary": "A higher diploma preparing students to teach English as a second language in schools and educational organisations.",
+  "overview": [
+    "The program gives students academic and technical skills in teaching English as a second language, with analytical tools from education. It is intended to prepare students for government schools, private schools and international educational organisations."
+  ],
+  "aims": [],
+  "entryRequirements": [
+    "Three passes in GCE Advanced Level, any stream; or",
+    "GCE Ordinary Level with a degree foundation program"
+  ],
+  "entryRoutes": [
+    {
+      "from": "al",
+      "note": "Three A/L passes in any stream"
+    },
+    {
+      "from": "ol",
+      "note": "With a degree foundation program"
+    }
+  ],
+  "modules": [],
+  "modulesNote": null,
+  "credits": null,
+  "careerOpportunities": [],
+  "levelComparison": null,
+  "fees": null,
+  "intakes": [
+    "January",
+    "May",
+    "September"
+  ],
+  "image": null,
+  "sourceUrl": "https://www.blccampus.edu.lk/index.php/Pages/Course/9",
+  "retrieved": "2026-11-28",
+  "verificationStatus": "needs-confirmation",
+  "reviewNotes": [
+    "Aims and career list on the source page are copied from a business program, so both are omitted.",
+    "The page also calls this an HND. Confirm the official title.",
+    "No subjects or awarding body shown."
+  ]
+}

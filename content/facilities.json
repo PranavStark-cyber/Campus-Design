@@ -1,0 +1,18 @@
+[
+  {
+    "id": "library",
+    "name": "Library"
+  },
+  {
+    "id": "it-lab",
+    "name": "IT laboratory"
+  },
+  {
+    "id": "gym",
+    "name": "Gymnasium"
+  },
+  {
+    "id": "co-curricular",
+    "name": "Co-curricular activities"
+  }
+]

@@ -1,0 +1,73 @@
+{
+  "slug": "bachelor-business-banking-finance",
+  "title": "Bachelor of Business in Banking and Finance (Hons)",
+  "school": "business",
+  "level": "bachelor",
+  "qualification": "Bachelor's degree (Honours)",
+  "duration": "Minimum 36 months",
+  "studyMode": null,
+  "awardingInstitution": null,
+  "universityProgram": null,
+  "summary": "An honours degree preparing students for professional work in the banking and finance sector.",
+  "overview": [
+    "The program aims to produce skilled professionals for banking and finance, and includes cooperative activity with industry and other academic institutions."
+  ],
+  "aims": [],
+  "entryRequirements": [
+    "Three passes in GCE Advanced Level, any stream; or",
+    "GCE Ordinary Level with a foundation course"
+  ],
+  "entryRoutes": [
+    {
+      "from": "al",
+      "note": "Three A/L passes in any stream"
+    },
+    {
+      "from": "ol",
+      "note": "With a foundation course"
+    }
+  ],
+  "modules": [
+    {
+      "code": "BBF 1113",
+      "title": "Business Management",
+      "credits": 3
+    },
+    {
+      "code": "BBF 1123",
+      "title": "Business Mathematics",
+      "credits": 3
+    },
+    {
+      "code": "BBF 1133",
+      "title": "Information Technology and Systems",
+      "credits": 3
+    }
+  ],
+  "modulesNote": "The official page lists only these three subjects. Ask admissions for the full curriculum.",
+  "credits": null,
+  "careerOpportunities": [
+    "Branch manager",
+    "Commercial lender",
+    "Financial analyst",
+    "Financial planner",
+    "Credit analyst",
+    "Operations manager",
+    "Bank examiner"
+  ],
+  "levelComparison": null,
+  "fees": null,
+  "intakes": [
+    "January",
+    "May",
+    "September"
+  ],
+  "image": null,
+  "sourceUrl": "https://www.blccampus.edu.lk/index.php/Pages/Course/1",
+  "retrieved": "2026-11-28",
+  "verificationStatus": "needs-confirmation",
+  "reviewNotes": [
+    "Page refers to the Faculty of Business and Accounting at Lincoln University College but does not state the awarding body explicitly.",
+    "Curriculum is incomplete on the source page."
+  ]
+}

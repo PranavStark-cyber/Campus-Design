@@ -1,0 +1,7 @@
+{
+  "_help": "Set a value to true only after BLC Campus has confirmed it in writing. In public mode (NEXT_PUBLIC_REVIEW_MODE=false) unapproved items are hidden.",
+  "awardingBodies": false,
+  "partners": false,
+  "leadership": false,
+  "facilities": false
+}

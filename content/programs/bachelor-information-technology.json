@@ -1,0 +1,61 @@
+{
+  "slug": "bachelor-information-technology",
+  "title": "Bachelor of Information Technology (Hons)",
+  "school": "technology",
+  "level": "bachelor",
+  "qualification": "Bachelor's degree (Honours)",
+  "duration": "Minimum 36 months",
+  "studyMode": null,
+  "awardingInstitution": null,
+  "universityProgram": null,
+  "summary": "An honours degree combining software, networks, web and databases with management and communication.",
+  "overview": [
+    "The program covers the foundations of information technology and how IT subjects are put into practice. It joins technical areas such as software, networks, web, databases and internet services with management, communication and human behaviour."
+  ],
+  "aims": [
+    "Understand how IT affects organisations, society and the global economy",
+    "Link study to regional economic development through work with industry and entrepreneurs",
+    "Develop communication, independence, creativity, critical judgement and ethical awareness"
+  ],
+  "entryRequirements": [
+    "Three passes in GCE Advanced Level, any stream; or",
+    "GCE Ordinary Level with an IT foundation program"
+  ],
+  "entryRoutes": [
+    {
+      "from": "al",
+      "note": "Three A/L passes in any stream"
+    },
+    {
+      "from": "ol",
+      "note": "With an IT foundation program"
+    }
+  ],
+  "modules": [],
+  "modulesNote": null,
+  "credits": null,
+  "careerOpportunities": [
+    "Software engineer",
+    "Systems analyst",
+    "Systems integrator",
+    "Information security officer",
+    "Network administrator",
+    "Technical support manager",
+    "Database manager",
+    "Application developer"
+  ],
+  "levelComparison": null,
+  "fees": null,
+  "intakes": [
+    "January",
+    "May",
+    "September"
+  ],
+  "image": null,
+  "sourceUrl": "https://www.blccampus.edu.lk/index.php/Pages/Course/12",
+  "retrieved": "2026-11-28",
+  "verificationStatus": "needs-confirmation",
+  "reviewNotes": [
+    "No subjects or awarding body shown on the source page."
+  ]
+}
